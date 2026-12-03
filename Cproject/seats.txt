@@ -1,0 +1,250 @@
+Movie: Avengers: Endgame | Seat 1: Available
+Movie: Avengers: Endgame | Seat 2: Available
+Movie: Avengers: Endgame | Seat 3: Available
+Movie: Avengers: Endgame | Seat 4: Available
+Movie: Avengers: Endgame | Seat 5: Available
+Movie: Avengers: Endgame | Seat 6: Available
+Movie: Avengers: Endgame | Seat 7: Available
+Movie: Avengers: Endgame | Seat 8: Available
+Movie: Avengers: Endgame | Seat 9: Available
+Movie: Avengers: Endgame | Seat 10: Available
+Movie: Avengers: Endgame | Seat 11: Available
+Movie: Avengers: Endgame | Seat 12: Available
+Movie: Avengers: Endgame | Seat 13: Available
+Movie: Avengers: Endgame | Seat 14: Available
+Movie: Avengers: Endgame | Seat 15: Available
+Movie: Avengers: Endgame | Seat 16: Available
+Movie: Avengers: Endgame | Seat 17: Available
+Movie: Avengers: Endgame | Seat 18: Available
+Movie: Avengers: Endgame | Seat 19: Available
+Movie: Avengers: Endgame | Seat 20: Available
+Movie: Avengers: Endgame | Seat 21: Available
+Movie: Avengers: Endgame | Seat 22: Available
+Movie: Avengers: Endgame | Seat 23: Available
+Movie: Avengers: Endgame | Seat 24: Available
+Movie: Avengers: Endgame | Seat 25: Available
+Movie: Avengers: Endgame | Seat 26: Available
+Movie: Avengers: Endgame | Seat 27: Available
+Movie: Avengers: Endgame | Seat 28: Available
+Movie: Avengers: Endgame | Seat 29: Available
+Movie: Avengers: Endgame | Seat 30: Available
+Movie: Avengers: Endgame | Seat 31: Available
+Movie: Avengers: Endgame | Seat 32: Available
+Movie: Avengers: Endgame | Seat 33: Available
+Movie: Avengers: Endgame | Seat 34: Available
+Movie: Avengers: Endgame | Seat 35: Available
+Movie: Avengers: Endgame | Seat 36: Available
+Movie: Avengers: Endgame | Seat 37: Available
+Movie: Avengers: Endgame | Seat 38: Available
+Movie: Avengers: Endgame | Seat 39: Available
+Movie: Avengers: Endgame | Seat 40: Available
+Movie: Avengers: Endgame | Seat 41: Available
+Movie: Avengers: Endgame | Seat 42: Available
+Movie: Avengers: Endgame | Seat 43: Available
+Movie: Avengers: Endgame | Seat 44: Available
+Movie: Avengers: Endgame | Seat 45: Available
+Movie: Avengers: Endgame | Seat 46: Available
+Movie: Avengers: Endgame | Seat 47: Available
+Movie: Avengers: Endgame | Seat 48: Available
+Movie: Avengers: Endgame | Seat 49: Available
+Movie: Avengers: Endgame | Seat 50: Available
+Movie: Inception | Seat 1: Available
+Movie: Inception | Seat 2: Available
+Movie: Inception | Seat 3: Available
+Movie: Inception | Seat 4: Available
+Movie: Inception | Seat 5: Available
+Movie: Inception | Seat 6: Available
+Movie: Inception | Seat 7: Available
+Movie: Inception | Seat 8: Available
+Movie: Inception | Seat 9: Available
+Movie: Inception | Seat 10: Available
+Movie: Inception | Seat 11: Available
+Movie: Inception | Seat 12: Available
+Movie: Inception | Seat 13: Available
+Movie: Inception | Seat 14: Available
+Movie: Inception | Seat 15: Available
+Movie: Inception | Seat 16: Available
+Movie: Inception | Seat 17: Available
+Movie: Inception | Seat 18: Available
+Movie: Inception | Seat 19: Available
+Movie: Inception | Seat 20: Available
+Movie: Inception | Seat 21: Available
+Movie: Inception | Seat 22: Available
+Movie: Inception | Seat 23: Available
+Movie: Inception | Seat 24: Available
+Movie: Inception | Seat 25: Available
+Movie: Inception | Seat 26: Available
+Movie: Inception | Seat 27: Available
+Movie: Inception | Seat 28: Available
+Movie: Inception | Seat 29: Available
+Movie: Inception | Seat 30: Available
+Movie: Inception | Seat 31: Available
+Movie: Inception | Seat 32: Available
+Movie: Inception | Seat 33: Available
+Movie: Inception | Seat 34: Available
+Movie: Inception | Seat 35: Available
+Movie: Inception | Seat 36: Available
+Movie: Inception | Seat 37: Available
+Movie: Inception | Seat 38: Available
+Movie: Inception | Seat 39: Available
+Movie: Inception | Seat 40: Available
+Movie: Inception | Seat 41: Available
+Movie: Inception | Seat 42: Available
+Movie: Inception | Seat 43: Available
+Movie: Inception | Seat 44: Available
+Movie: Inception | Seat 45: Available
+Movie: Inception | Seat 46: Available
+Movie: Inception | Seat 47: Available
+Movie: Inception | Seat 48: Available
+Movie: Inception | Seat 49: Available
+Movie: Inception | Seat 50: Available
+Movie: Interstellar | Seat 1: Available
+Movie: Interstellar | Seat 2: Available
+Movie: Interstellar | Seat 3: Available
+Movie: Interstellar | Seat 4: Available
+Movie: Interstellar | Seat 5: Available
+Movie: Interstellar | Seat 6: Available
+Movie: Interstellar | Seat 7: Available
+Movie: Interstellar | Seat 8: Available
+Movie: Interstellar | Seat 9: Available
+Movie: Interstellar | Seat 10: Available
+Movie: Interstellar | Seat 11: Available
+Movie: Interstellar | Seat 12: Available
+Movie: Interstellar | Seat 13: Available
+Movie: Interstellar | Seat 14: Available
+Movie: Interstellar | Seat 15: Available
+Movie: Interstellar | Seat 16: Available
+Movie: Interstellar | Seat 17: Available
+Movie: Interstellar | Seat 18: Available
+Movie: Interstellar | Seat 19: Available
+Movie: Interstellar | Seat 20: Available
+Movie: Interstellar | Seat 21: Available
+Movie: Interstellar | Seat 22: Available
+Movie: Interstellar | Seat 23: Available
+Movie: Interstellar | Seat 24: Available
+Movie: Interstellar | Seat 25: Available
+Movie: Interstellar | Seat 26: Available
+Movie: Interstellar | Seat 27: Available
+Movie: Interstellar | Seat 28: Available
+Movie: Interstellar | Seat 29: Available
+Movie: Interstellar | Seat 30: Available
+Movie: Interstellar | Seat 31: Available
+Movie: Interstellar | Seat 32: Available
+Movie: Interstellar | Seat 33: Available
+Movie: Interstellar | Seat 34: Available
+Movie: Interstellar | Seat 35: Available
+Movie: Interstellar | Seat 36: Available
+Movie: Interstellar | Seat 37: Available
+Movie: Interstellar | Seat 38: Available
+Movie: Interstellar | Seat 39: Available
+Movie: Interstellar | Seat 40: Available
+Movie: Interstellar | Seat 41: Available
+Movie: Interstellar | Seat 42: Available
+Movie: Interstellar | Seat 43: Available
+Movie: Interstellar | Seat 44: Available
+Movie: Interstellar | Seat 45: Available
+Movie: Interstellar | Seat 46: Available
+Movie: Interstellar | Seat 47: Available
+Movie: Interstellar | Seat 48: Available
+Movie: Interstellar | Seat 49: Available
+Movie: Interstellar | Seat 50: Available
+Movie: KGF: Chapter 2 | Seat 1: Available
+Movie: KGF: Chapter 2 | Seat 2: Available
+Movie: KGF: Chapter 2 | Seat 3: Available
+Movie: KGF: Chapter 2 | Seat 4: Available
+Movie: KGF: Chapter 2 | Seat 5: Booked
+Movie: KGF: Chapter 2 | Seat 6: Available
+Movie: KGF: Chapter 2 | Seat 7: Available
+Movie: KGF: Chapter 2 | Seat 8: Available
+Movie: KGF: Chapter 2 | Seat 9: Available
+Movie: KGF: Chapter 2 | Seat 10: Available
+Movie: KGF: Chapter 2 | Seat 11: Available
+Movie: KGF: Chapter 2 | Seat 12: Available
+Movie: KGF: Chapter 2 | Seat 13: Available
+Movie: KGF: Chapter 2 | Seat 14: Available
+Movie: KGF: Chapter 2 | Seat 15: Available
+Movie: KGF: Chapter 2 | Seat 16: Available
+Movie: KGF: Chapter 2 | Seat 17: Available
+Movie: KGF: Chapter 2 | Seat 18: Available
+Movie: KGF: Chapter 2 | Seat 19: Available
+Movie: KGF: Chapter 2 | Seat 20: Available
+Movie: KGF: Chapter 2 | Seat 21: Available
+Movie: KGF: Chapter 2 | Seat 22: Available
+Movie: KGF: Chapter 2 | Seat 23: Available
+Movie: KGF: Chapter 2 | Seat 24: Available
+Movie: KGF: Chapter 2 | Seat 25: Available
+Movie: KGF: Chapter 2 | Seat 26: Available
+Movie: KGF: Chapter 2 | Seat 27: Available
+Movie: KGF: Chapter 2 | Seat 28: Available
+Movie: KGF: Chapter 2 | Seat 29: Available
+Movie: KGF: Chapter 2 | Seat 30: Available
+Movie: KGF: Chapter 2 | Seat 31: Available
+Movie: KGF: Chapter 2 | Seat 32: Available
+Movie: KGF: Chapter 2 | Seat 33: Available
+Movie: KGF: Chapter 2 | Seat 34: Available
+Movie: KGF: Chapter 2 | Seat 35: Available
+Movie: KGF: Chapter 2 | Seat 36: Available
+Movie: KGF: Chapter 2 | Seat 37: Available
+Movie: KGF: Chapter 2 | Seat 38: Available
+Movie: KGF: Chapter 2 | Seat 39: Available
+Movie: KGF: Chapter 2 | Seat 40: Available
+Movie: KGF: Chapter 2 | Seat 41: Available
+Movie: KGF: Chapter 2 | Seat 42: Available
+Movie: KGF: Chapter 2 | Seat 43: Available
+Movie: KGF: Chapter 2 | Seat 44: Available
+Movie: KGF: Chapter 2 | Seat 45: Available
+Movie: KGF: Chapter 2 | Seat 46: Available
+Movie: KGF: Chapter 2 | Seat 47: Available
+Movie: KGF: Chapter 2 | Seat 48: Available
+Movie: KGF: Chapter 2 | Seat 49: Available
+Movie: KGF: Chapter 2 | Seat 50: Available
+Movie: Jailer | Seat 1: Available
+Movie: Jailer | Seat 2: Available
+Movie: Jailer | Seat 3: Available
+Movie: Jailer | Seat 4: Available
+Movie: Jailer | Seat 5: Available
+Movie: Jailer | Seat 6: Available
+Movie: Jailer | Seat 7: Available
+Movie: Jailer | Seat 8: Available
+Movie: Jailer | Seat 9: Available
+Movie: Jailer | Seat 10: Available
+Movie: Jailer | Seat 11: Available
+Movie: Jailer | Seat 12: Available
+Movie: Jailer | Seat 13: Available
+Movie: Jailer | Seat 14: Available
+Movie: Jailer | Seat 15: Available
+Movie: Jailer | Seat 16: Available
+Movie: Jailer | Seat 17: Available
+Movie: Jailer | Seat 18: Available
+Movie: Jailer | Seat 19: Available
+Movie: Jailer | Seat 20: Available
+Movie: Jailer | Seat 21: Available
+Movie: Jailer | Seat 22: Available
+Movie: Jailer | Seat 23: Available
+Movie: Jailer | Seat 24: Available
+Movie: Jailer | Seat 25: Available
+Movie: Jailer | Seat 26: Available
+Movie: Jailer | Seat 27: Available
+Movie: Jailer | Seat 28: Available
+Movie: Jailer | Seat 29: Available
+Movie: Jailer | Seat 30: Available
+Movie: Jailer | Seat 31: Available
+Movie: Jailer | Seat 32: Available
+Movie: Jailer | Seat 33: Available
+Movie: Jailer | Seat 34: Available
+Movie: Jailer | Seat 35: Available
+Movie: Jailer | Seat 36: Available
+Movie: Jailer | Seat 37: Available
+Movie: Jailer | Seat 38: Available
+Movie: Jailer | Seat 39: Available
+Movie: Jailer | Seat 40: Available
+Movie: Jailer | Seat 41: Available
+Movie: Jailer | Seat 42: Available
+Movie: Jailer | Seat 43: Available
+Movie: Jailer | Seat 44: Available
+Movie: Jailer | Seat 45: Available
+Movie: Jailer | Seat 46: Available
+Movie: Jailer | Seat 47: Available
+Movie: Jailer | Seat 48: Available
+Movie: Jailer | Seat 49: Available
+Movie: Jailer | Seat 50: Available

@@ -1,0 +1,159 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+#define MAX_SEATS 10
+
+struct Seat {
+    int seatNumber;
+    int isBooked;
+    char passengerName[50];
+    char movieName[100];
+    struct Seat* next;
+};
+
+struct QueueNode {
+    char name[50];
+    struct QueueNode* next;
+};
+
+struct Queue {
+    struct QueueNode* front;
+    struct QueueNode* rear;
+};
+
+struct Seat* initializeSeats() {
+    struct Seat* head = NULL;
+    struct Seat* temp = NULL;
+
+    for (int i = 1; i <= MAX_SEATS; i++) {
+        struct Seat* newSeat = (struct Seat*)malloc(sizeof(struct Seat));
+        newSeat->seatNumber = i;
+        newSeat->isBooked = 0;
+        strcpy(newSeat->passengerName, "N/A");
+        strcpy(newSeat->movieName, "N/A");
+        newSeat->next = NULL;
+
+        if (head == NULL) {
+            head = newSeat;
+        } else {
+            temp->next = newSeat;
+        }
+        temp = newSeat;
+    }
+
+    return head;
+}
+
+void showSeats(struct Seat* head) {
+    printf("\nSeat Status:\n");
+    while (head != NULL) {
+        printf("Seat %d: %s | Passenger: %s | Movie: %s\n",
+               head->seatNumber,
+               head->isBooked ? "Booked" : "Available",
+               head->passengerName,
+               head->movieName);
+        head = head->next;
+    }
+}
+
+void cancelTicket(struct Seat* head, const char name[]) {
+    struct Seat* temp = head;
+    while (temp != NULL) {
+        if (temp->isBooked && strcmp(temp->passengerName, name) == 0) {
+            temp->isBooked = 0;
+            strcpy(temp->passengerName, "N/A");
+            strcpy(temp->movieName, "N/A");
+            printf("Booking for %s canceled. Seat %d available.\n", name, temp->seatNumber);
+            return;
+        }
+        temp = temp->next;
+    }
+    printf("No booking found for %s.\n", name);
+}
+
+void initializeQueue(struct Queue* q) {
+    q->front = q->rear = NULL;
+}
+
+void enqueueBookingRequest(struct Queue* q, const char name[]) {
+    struct QueueNode* newNode = (struct QueueNode*)malloc(sizeof(struct QueueNode));
+    strcpy(newNode->name, name);
+    newNode->next = NULL;
+
+    if (q->rear == NULL) {
+        q->front = q->rear = newNode;
+    } else {
+        q->rear->next = newNode;
+        q->rear = newNode;
+    }
+
+    printf("%s added to booking queue.\n", name);
+}
+
+void showBookingQueue(struct Queue* q) {
+    printf("\nBooking Queue:\n");
+    if (q->front == NULL) {
+        printf("Queue is empty.\n");
+        return;
+    }
+
+    struct QueueNode* temp = q->front;
+    while (temp != NULL) {
+        printf("%s -> ", temp->name);
+        temp = temp->next;
+    }
+    printf("NULL\n");
+}
+
+void processBooking(struct Seat* head, struct Queue* q, const char movie[]) {
+    if (q->front == NULL) {
+        printf("Booking queue is empty.\n");
+        return;
+    }
+
+    struct Seat* temp = head;
+    while (temp != NULL && temp->isBooked) {
+        temp = temp->next;
+    }
+
+    if (temp == NULL) {
+        printf("All seats are booked.\n");
+        return;
+    }
+
+    struct QueueNode* person = q->front;
+    strcpy(temp->passengerName, person->name);
+    strcpy(temp->movieName, movie);
+    temp->isBooked = 1;
+
+    printf("Seat %d booked for %s.\n", temp->seatNumber, person->name);
+
+    q->front = q->front->next;
+    free(person);
+
+    if (q->front == NULL) {
+        q->rear = NULL;
+    }
+}
+
+int main() {
+    struct Seat* seats = initializeSeats();
+    struct Queue bookingQueue;
+    initializeQueue(&bookingQueue);
+
+    enqueueBookingRequest(&bookingQueue, "Alice");
+    enqueueBookingRequest(&bookingQueue, "Bob");
+    enqueueBookingRequest(&bookingQueue, "Charlie");
+
+    processBooking(seats, &bookingQueue, "Avengers");
+    processBooking(seats, &bookingQueue, "Avengers");
+
+    showSeats(seats);
+    showBookingQueue(&bookingQueue);
+
+    cancelTicket(seats, "Alice");
+    showSeats(seats);
+
+    return 0;
+}
